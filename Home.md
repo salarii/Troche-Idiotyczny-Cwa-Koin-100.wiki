@@ -1,1 +1,1 @@
-Welcome to the ratcoin wiki!fdfgdfgdfgdfgdfgdfgdfgdfg
+![](http://s14.postimg.org/ejb72p2lt/topology.png)Welcome to the ratcoin wiki!
