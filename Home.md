@@ -19,3 +19,5 @@ The purpose of the system:
 ![](http://s14.postimg.org/ejb72p2lt/topology.png)
 
 ###There are few  kinds of participants in this network:
+
+                                         ### Trackers
