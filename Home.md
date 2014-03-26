@@ -63,7 +63,7 @@ Sending Ack token condition:
 ![](http://s16.postimg.org/5lqsq2n1x/ack_token.png)
 Sending double spending token condition:
 ![](http://s27.postimg.org/5wv6wqgqb/double_Spending.png)
-### Exchanges
+
 
 
 
