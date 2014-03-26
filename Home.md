@@ -20,4 +20,4 @@ The purpose of the system:
 
 ###There are few  kinds of participants in this network:
 
-                                         ### Trackers
+###                                         Trackers
