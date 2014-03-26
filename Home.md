@@ -63,7 +63,9 @@ Sending Ack token condition:
 ![](http://s16.postimg.org/5lqsq2n1x/ack_token.png)
 Sending double spending token condition:
 ![](http://s27.postimg.org/5wv6wqgqb/double_Spending.png)
+
 ### Exchanges
+
 Since coins can't be converted back to bitcoins, there is need  to trade them on exchanges.
 I imagine that an exchanges have initiative to pay the most prominent monitors for proper audit. The reason of this is to create perception within traders that system is reliable and stable, although in fact it is as strong as its participants. So playing with better ones make whole business more robust.
 I estimate that market value of one rat coin should be around 75-80% of satoshi.
@@ -75,11 +77,11 @@ Network contains certain amount of independently working trackers. In such envir
 ???????????????? ??????????
 Forbidden tracker fraudulent activities:
 * rejection to connect or update for new network participants
-*  staying  mute toward some trackers, isolating them  
-*  creating fraudulent information in order to cause disruption of transaction processing
-*  laying about cheating  behaviour of honest nodes in order to decrease their ranking
-*  fail to cooperate with monitors
-*  huge delays ( this is rather hardware or badly written software problem )
+* staying  mute toward some trackers, isolating them  
+* creating fraudulent information in order to cause disruption of transaction processing
+* laying about cheating  behaviour of honest nodes in order to decrease their ranking
+* fail to cooperate with monitors
+* huge delays ( this is rather hardware or badly written software problem )
 Fixing issue:
 Sometimes there is a way to deduce who is spoiling
 Any vital information should be encrypted, so analyzing messages should be enough to find out what really happened in the network.
@@ -90,9 +92,7 @@ The fake tracker try to  establish connections with trackers, which experienced 
 Investigation procedure  fallows those rules:
 * Both  parties get virtual reputation penalty ( which  is proportional  to committed offense )
 * Fake tracker  performs  normal activities trying to reproduce condition under with previous problems arouse
-* Fake tracker  performs its  activities  as  long as following conditions will be meet: 
-a) Virtual penalty will be outweigh by new reputation point ( in general nodes gets reputation with time whenever they work correctly and there are no complains ) investigation procedure finishes and nodes  are  considered to be honest
-b) One or both parties are malfunctioning, in this case penalty is induced. If charges are serious, 	for example tracker refuses to transmit transactions, its reputation is zeroed and status 	 	changed to outlawed( other trackers may safely refuse to work with the outlawed ). Whatever is the penalty  this concludes investigation procedure.
+* Fake tracker  performs its  activities  as  long as following conditions will be meet: a) Virtual penalty will be outweigh by new reputation point ( in general nodes gets reputation with time whenever they work correctly and there are no complains ) investigation procedure finishes and nodes  are  considered to be honest b) One or both parties are malfunctioning, in this case penalty is induced. If charges are serious, for example tracker refuses to transmit transactions, its reputation is zeroed and status changed to outlawed( other trackers may safely refuse to work with the outlawed ). Whatever is the penalty  this concludes investigation procedure.
 Outlawed trackers in order to regain reputation should possibly wait some period of time. After that they get some very low reputation, than synchronize their transaction history and start normal operations
 
 
