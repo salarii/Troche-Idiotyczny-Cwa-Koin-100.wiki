@@ -95,7 +95,29 @@ Investigation procedure  fallows those rules:
 * Fake tracker  performs  normal activities trying to reproduce condition under with previous problems arouse
 * Fake tracker  performs its  activities  as  long as following conditions will be meet: a) Virtual penalty will be outweigh by new reputation point ( in general nodes gets reputation with time whenever they work correctly and there are no complains ) investigation procedure finishes and nodes  are  considered to be honest; b) One or both parties are malfunctioning, in this case penalty is induced. If charges are serious, for example tracker refuses to transmit transactions, its reputation is zeroed and status  changed to outlawed( other trackers may safely refuse to work with the outlawed . Whatever is the penalty  this concludes investigation procedure.
 
-Outlawed trackers in order to regain reputation should possibly wait some period of time. After that they get some very low reputation, than synchronize their transaction history and start normal operations
+Outlawed trackers in order to regain reputation should possibly wait some period of time. After that they get some very low reputation, than synchronize their transaction history and start normal operations.
+
+### Transaction problem
+I will refer  here to  transaction but  it may be easily thought as bundle of  1000 transactions
+Another critical problem may be undelivered transactions. This may happened when handful of trackers confirm a transaction correctly but those on borders fail to transmit it further.
+In this case monitor should gather transaction tokens which have been sent, deducing from content and try to find out which trackers have failed to promote transaction to the other members of network
+Tracker in general  can't refuse connection if proposed, so if any tracker has only one connection it is very probable that soon it will be outlawed based on fact that it is not verbose enough.
+In general, if tracker produce ack_token but  transaction will not reach the most reputable tracers and at the same time investigation shows that the tracker was not verbose enough, it immediately suffers severe penalty.
+Then some kind of roll back or retransmission attempt will be made to fix issue. In general if originating tracer fail to deliver for prolonged time, it will be also penalized.
+
+For example:
+Two honest trackers have been outnumbered by three malfunctioning and transaction haven't reached any further then those five. After investigation two malfunctioning trackers were outlawed.
+ Now origin tracker have better environment but it knows that it has to try harder to deliver transaction otherwise it also may end up outlawed.
+Hence it asks monitor for list of top 3 trackers in order to work with best what available. Those are honest so soon transactions spread along network and the originating node is satisfied.
+In this scenario we can speculate that the originating node used services of some marginally known tracker. It was risk because those may be less reliable and propagation of transactions last longer.
+
+In case of failure of the originating tracker in delivery of a transaction, it is outlawed and his duties fall on second which was informed about transaction after him ( but originating tracker was paid for delivery, so it is rather wrong turn of action for this second tracker, hence there is initiative for honest trackers to detect and take down ones who don't put enough effort.. at the same time price for auditing transaction have to be affordable to stay competitive with more shady trackers ).  
+
+A tracker is obliged to participate in synchronization with new network members. It creates copy of its balance attach  time stamp to it and send it to requesting tracker. It is up to new member to keep up with new transaction which take place  after given time stamp. Synchronization is heavy so it is low priority task for network it may be stalled for some time with low penalty.
+
+Since a tracker especially minor ones can be easily omitted  during a transactions bundle broadcasting, all tracker are obliged to  inform about processed tokens if asked. If given tracker notice lack of given token, in its record, it may request its content. This is higher priority task so potential penalty for stalling is more severe than in case of a synchronization request.
+
+
 
 
 
