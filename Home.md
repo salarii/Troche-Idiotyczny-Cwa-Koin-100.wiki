@@ -53,10 +53,12 @@ Typical transaction flow ( simplified version, this is vital so I will elaborate
 * generate three outputs transaction, one output will be destination address, second fee for tracker balance address, the rest send back to its own wallet.
 * tracker than  waits, bundle  all  recent  transactions and transmits them in one chunk to the network, other trackers are oblige to transmit it further( if monitors find out that some tracers failed to do so without the reason they are immediately outlawed ).
 ![](http://s3.postimg.org/s7159327n/transaction_Propagation.png)
+
 Every tracker after sending transactions waits to get back ok_token or fail_token( in case of double spending or fraudulent behavior of tracker ). Tracker  can  generate  ok_token when all his neighbor already know about given transaction and  consider them as valid. 
 ???????????????????????? ?
 Ok_token is sent to tracker which has informed about transaction, when origin tracker gets ok_tokens of fail_token from all trackers it is sending commit  or no_commit( this only after audit ) token which is finishing transaction. If any tracker is missing, tokens may initiate audit procedure which may end up in clearing the issue by monitors.
 ![](http://s30.postimg.org/pgfv06on5/typical_message_exchange.png)
+
 After some time node may ask the most reputable trackers if the transaction happened, the same procedure may be done by receiving node in order to prove transaction existence
 In case of problem with overflowing network, participants may try to stall each other or try negotiate some less rough timing. If any participant can't keep up with network for prolonged time its reputation will inevitably drop ( exception from  this are nodes which would be slow )
 Sending Ack token condition:
