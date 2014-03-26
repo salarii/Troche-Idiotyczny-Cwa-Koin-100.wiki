@@ -17,9 +17,5 @@ The purpose of the system:
 
 ### network topology overview:
 ![](http://s14.postimg.org/ejb72p2lt/topology.png)
-There are few  kinds of participants in this network:
-***
 
-
-***
-> dfgdfgdg
+###There are few  kinds of participants in this network:
