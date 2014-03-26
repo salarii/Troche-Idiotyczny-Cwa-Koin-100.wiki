@@ -20,4 +20,48 @@ The purpose of the system:
 
 ###There are few  kinds of participants in this network:
 
-###                                         Trackers
+### 1.Trackers
+Tracker should handle as many connection from nodes as possible in order to earn some coins. After gathering a bunch of them, it would  pack  and  send them to others, valid or even invalid trackers to let  them know about. Delivering protocol would base on  fact that tracker have to process transactions  from other  tracers, otherwise they may be outlawed by monitors( after some complains from other tracers ). Any  kind of  fraudulent  or suspicious  behavior  should  be noticed  and  reported  to  monitors, in case  of  contradictions  tracker may be  willing  to  ask monitors  about  other counter parties  and  play  accordingly. In  general  all reputable  trackers should  confirm  that  given  transaction  is valid ( there was no double spending and  hashes are correct ) produce and send back valid  transaction token  in  order  to  confirm it  finally when ack arrives. In case of  malfunctioning of  some trackers  operation could be suspended and trackers may  want  to  determine  if  reason  of  problem  was   double  spending  initiated  by node  or some kind  of  fraudulent behavior of  one  or  more  tracker. Monitors have important role during resolution of conflict -  they determine which trackers are misbehaving  and penalize their reputation ranking. 
+Tracker  need   to  communicate  with  monitors  via diagnostic  protocol this is needed for monitor to determine  network health  and  for tracker to  keep high reputation.
+  Trackers with low reputation may be willing to reconcile  in  order  to  do so may  ask  other more reputable trackers for guidance  or  monitor for tips haw to proceed.  Tracker may charge whatever they want for transactions, however node may try to to find the cheapest possible tracer  ????
+![](http://s23.postimg.org/fcv20cb9n/tracker.png)
+### 2.Identification ???
+Every tracker and monitor has their own unique private and public key, ranking is based on public keys rather than IP addresses. Any important control message should be encrypted. It is important to store messages for some time, because when problems arise they serves during investigation procedure.
+![](http://s18.postimg.org/j0ks7teax/encryption_chain.png)
+### 3.Monitors
+Monitors are looking into trackers activity, ranking them according to some internal regulations( basically check how given tracker behaves ant rate them properly, idea is to outlaw some destructive trackers before  they will cause serious damage ), measuring  statistic and health of network, charging 3-rd parties like exchanges* or trackers* or nodes* for auditing services.
+*if those feel need to use given monitor service. ?????
+![](http://s16.postimg.org/p3u4qxd51/reputation_Ranking.png)
+Typical reputation increase should follow below pattern:
+![](http://s28.postimg.org/zab4ffq59/recomended_Reputation_Progres.png)
+### 4.Nodes
+Node perform wallet management, keep balance, send transfers. In order to perform its duties correctly node should establish  connections with most reliable  trackers. In case of  performing transfers it is also important to find the cheapest solution available.
+In order to achieve those goals, user may want to find trackers manually or use monitors. Node may ask any tracker about any balance in case of lack of cooperation. It may complain about tracker behaviour to monitor.
+In this network one never really knows if transaction  happens. Parties may agree that transaction is valid if, for example, top 10 reputable trackers accepted it, but those issues are pretty arbitrary in this environment and should be object of some kind of consensus.
+If, for example, transaction stalls and even most reputable tracker can't agree, after some time monitors will resolve issue and new  10  most reputable trackers emerge soon with the same version of truth. At that point others will have to comply to regain reputation.
+Theoretically may happened, that transaction is partially accepted by network, but network is not able to resolve who have made  mistake. This scenario  is possible  if a lot of trackers and monitors and nodes are malfunctioning and conduct fraudulent activities. In this case there is always chance that there will be a monitor which diagnoses issue properly and all honest  participants will unite around this truth in order to defend health of the network (and value they buried here).
+![](http://s29.postimg.org/wjwibfwo7/origin_Address.png) ???
+The roots of intrinsic value of ratcoin environment are inputs (from bitcoin blockchain) of 
+transactions to the ratcoin origin address, which are copied to ratcoin environment. In charge of this activity will be trackers which would scan the ratcoin origin bitcoin address for incoming transaction.
+Balance on ratcoin side will be equal to bitcoin which have been sent. It should be possible to reclaim them in ratcoin realm using the same private keys.
+### 5.Storing transactions
+Transaction would be stored by trackers or eventually by  monitors if they feel need for this. Encryption used would be the same as in bitcoin network for obvious reasons ( bitcoin  private keys have to work )
+There is no need to keep track  of all operations, what matters is balance, the current balance have to be equal amount stored already in the ratcoin network origin address
+In general the current state of network is something arbitrary, any participant could have its own version of truth, but some versions will be always different, hence reputation is the way to distinguish better truth.
+Typical transaction flow ( simplified version, this is vital so I will elaborate over this more at some point ):
+* node try to find reputable and cheap tracker
+* generate three outputs transaction, one output will be destination address, second fee for tracker balance address, the rest send back to its own wallet.
+* tracker than  waits, bundle  all  recent  transactions and transmits them in one chunk to the network, other trackers are oblige to transmit it further( if monitors find out that some tracers failed to do so without the reason they are immediately outlawed ).
+![](http://s3.postimg.org/s7159327n/transaction_Propagation.png)
+Every tracker after sending transactions waits to get back ok_token or fail_token( in case of double spending or fraudulent behavior of tracker ). Tracker  can  generate  ok_token when all his neighbor already know about given transaction and  consider them as valid. 
+???????????????????????? ?
+Ok_token is sent to tracker which has informed about transaction, when origin tracker gets ok_tokens of fail_token from all trackers it is sending commit  or no_commit( this only after audit ) token which is finishing transaction. If any tracker is missing, tokens may initiate audit procedure which may end up in clearing the issue by monitors.
+![](http://s30.postimg.org/pgfv06on5/typical_message_exchange.png)
+After some time node may ask the most reputable trackers if the transaction happened, the same procedure may be done by receiving node in order to prove transaction existence
+In case of problem with overflowing network, participants may try to stall each other or try negotiate some less rough timing. If any participant can't keep up with network for prolonged time its reputation will inevitably drop ( exception from  this are nodes which would be slow )
+Sending Ack token condition:
+![](http://s16.postimg.org/5lqsq2n1x/ack_token.png)
+
+
+
+
