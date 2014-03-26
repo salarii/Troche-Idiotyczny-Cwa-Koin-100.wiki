@@ -94,6 +94,7 @@ Investigation procedure  fallows those rules:
 * Both  parties get virtual reputation penalty ( which  is proportional  to committed offense )
 * Fake tracker  performs  normal activities trying to reproduce condition under with previous problems arouse
 * Fake tracker  performs its  activities  as  long as following conditions will be meet: a) Virtual penalty will be outweigh by new reputation point ( in general nodes gets reputation with time whenever they work correctly and there are no complains ) investigation procedure finishes and nodes  are  considered to be honest; b) One or both parties are malfunctioning, in this case penalty is induced. If charges are serious, for example tracker refuses to transmit transactions, its reputation is zeroed and status  changed to outlawed( other trackers may safely refuse to work with the outlawed . Whatever is the penalty  this concludes investigation procedure.
+
 Outlawed trackers in order to regain reputation should possibly wait some period of time. After that they get some very low reputation, than synchronize their transaction history and start normal operations
 
 
