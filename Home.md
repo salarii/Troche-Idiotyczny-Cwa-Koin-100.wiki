@@ -70,7 +70,8 @@ I estimate that market value of one rat coin should be around 75-80% of satoshi.
 
 ### Some more details:
 Examples of fraudulent behaviour and ways to solve issue:
-1. Network contains certain amount of independently working trackers. In such environment it is very hard to spot and eliminate fraudulent behavior.
+### Problem 1 ??
+Network contains certain amount of independently working trackers. In such environment it is very hard to spot and eliminate fraudulent behavior.
 ???????????????? ??????????
 Forbidden tracker fraudulent activities:
 * rejection to connect or update for new network participants
@@ -83,17 +84,16 @@ Fixing issue:
 Sometimes there is a way to deduce who is spoiling
 Any vital information should be encrypted, so analyzing messages should be enough to find out what really happened in the network.
 ![](http://s30.postimg.org/ouvhhtiyp/problem_solving.png)
-2. In more complex situation there may arise need for monitor to step in and create so called fake tracker( or investigation tracker )
+In more complex situation there may arise need for monitor to step in and create so called fake tracker( or investigation tracker )
 The fake tracker try to  establish connections with trackers, which experienced communication problems and have been complaining about their counter party. The fake tracker triggers investigation procedure after connection is established.
 ![](http://s27.postimg.org/85ingmc5v/mute_problem.png)
 Investigation procedure  fallows those rules:
 * Both  parties get virtual reputation penalty ( which  is proportional  to committed offense )
 * Fake tracker  performs  normal activities trying to reproduce condition under with previous problems arouse
 * Fake tracker  performs its  activities  as  long as following conditions will be meet: 
-Virtual penalty will be outweigh by new reputation point ( in general nodes gets reputation with time whenever they work correctly and there are no complains ) investigation procedure finishes and nodes  are  considered to be honest
-One or both parties are malfunctioning, in this case penalty is induced. If charges are serious, 	for example tracker refuses to transmit transactions, its reputation is zeroed and status 	 	changed to outlawed( other trackers may safely refuse to work with the outlawed ). Whatever is the penalty  this concludes investigation procedure.
+a) Virtual penalty will be outweigh by new reputation point ( in general nodes gets reputation with time whenever they work correctly and there are no complains ) investigation procedure finishes and nodes  are  considered to be honest
+b) One or both parties are malfunctioning, in this case penalty is induced. If charges are serious, 	for example tracker refuses to transmit transactions, its reputation is zeroed and status 	 	changed to outlawed( other trackers may safely refuse to work with the outlawed ). Whatever is the penalty  this concludes investigation procedure.
 Outlawed trackers in order to regain reputation should possibly wait some period of time. After that they get some very low reputation, than synchronize their transaction history and start normal operations
-
 
 
 
