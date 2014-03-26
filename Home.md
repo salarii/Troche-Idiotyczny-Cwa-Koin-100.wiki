@@ -1,6 +1,7 @@
 ###My system called Ratcoin represents new approach to way how cryptocurrency may work. For now it is pure abstract consideration. I hope this new paradigm will find some traction within the community. Any constructive comment and critics are highly appreciated.
 
 [oko obrazek](https://www.dropbox.com/s/n7ks4b2xmt9xi65/Obraz%200020.jpg)
+![oko obrasek](https://www.dropbox.com/s/n7ks4b2xmt9xi65/Obraz%200020.jpg)
 
 ###(status):
 Drop creation of documentation for a while. I am preparing myself for actual development, do some planing and setup. I will start real work in May, since I will have much more time then.
