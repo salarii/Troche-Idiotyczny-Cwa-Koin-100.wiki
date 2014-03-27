@@ -38,6 +38,7 @@ Typical reputation increase should follow below pattern:
 ![](http://s28.postimg.org/zab4ffq59/recomended_Reputation_Progres.png)
 
 Exchanges
+blablbabab
 
 ### Nodes
 Node perform wallet management, keep balance, send transfers. In order to perform its duties correctly node should establish  connections with most reliable  trackers. In case of  performing transfers it is also important to find the cheapest solution available.
