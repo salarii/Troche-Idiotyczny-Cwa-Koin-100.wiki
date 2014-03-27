@@ -37,8 +37,7 @@ Monitors are looking into trackers activity, ranking them according to some inte
 Typical reputation increase should follow below pattern:
 ![](http://s28.postimg.org/zab4ffq59/recomended_Reputation_Progres.png)
 
-Exchanes:
-Since coins can't be converted back to bitcoins, there is need  to trade them on exchanges.
+Exchanes: Since coins can't be converted back to bitcoins, there is need  to trade them on exchanges.
 I imagine that an exchanges have initiative to pay the most prominent monitors for proper audit. The reason of this is to create perception within traders that system is reliable and stable, although in fact it is as strong as its participants. So playing with better ones make whole business more robust.
 I estimate that market value of one rat coin should be around 75-80% of satoshi
 
