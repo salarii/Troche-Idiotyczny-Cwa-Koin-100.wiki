@@ -60,7 +60,8 @@ Typical transaction flow ( simplified version, this is vital so I will elaborate
 
 Every tracker after sending transactions waits to get back ok_token or fail_token( in case of double spending or fraudulent behavior of tracker ). Tracker  can  generate  ok_token when all his neighbor already know about given transaction and  consider them as valid. 
 ???????????????????????? ?
-When origin tracker gets ok_token or fail_token from all trackers, ok_token is sent back to tracker which has informed about transaction. When origin tracker gets ok_token or fail_token from all trackers, origin tracker is sending commit or no_commit token ( this only after audit ) that ends transaction. If any tracker is missing tokens may initiate audit procedure which may end up in clearing the issue by monitors.
+When origin tracker gets ok_token or fail_token from all trackers, ok_token is sent back to tracker which has informed about transaction. When it gets ok_token or fail_token from all trackers, origin tracker is sending commit or no_commit token ( this only after audit ) that ends transaction.
+jeśli w trakcie powyzszej procedury ktorys z uczestniczacych trakerow dostrzeze ze otrzymuje niewlasciwe tokeny should "If during above procedure tracker is missing tokens" should initiate audit procedure that may end up in clearing the issue by monitors.
 ![](http://s30.postimg.org/pgfv06on5/typical_message_exchange.png)
 
 After some time node may ask the most reputable trackers if the transaction happened, the same procedure may be done by receiving node in order to prove transaction existence
