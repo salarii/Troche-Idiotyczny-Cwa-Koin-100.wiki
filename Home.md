@@ -37,7 +37,7 @@ Monitors are looking into trackers activity, ranking them according to some inte
 Typical reputation increase should follow below pattern:
 ![](http://s28.postimg.org/zab4ffq59/recomended_Reputation_Progres.png)
 
-Exchanges
+Exchanges.
 blablbabab
 
 ### Nodes
