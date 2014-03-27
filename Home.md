@@ -4,7 +4,6 @@
 
 [link q temat](https://github.com/salivan-ratcoin-dev-team/ratcoin/wiki#identification-)
 
-###(status):
 Drop creation of documentation for a while. I am preparing myself for actual development, do some planing and setup. I will start real work in May, since I will have much more time then.
 
 As of yet I don't have time to start any development (maybe  during summer)
@@ -29,22 +28,27 @@ Tracker should handle as many connection from nodes as possible in order to earn
 Tracker  need   to  communicate  with  monitors  via diagnostic  protocol this is needed for monitor to determine  network health  and  for tracker to  keep high reputation.
   Trackers with low reputation may be willing to reconcile  in  order  to  do so may  ask  other more reputable trackers for guidance  or  monitor for tips haw to proceed.  Tracker may charge whatever they want for transactions, however node may try to to find the cheapest possible tracer  ????
 ![](http://s23.postimg.org/fcv20cb9n/tracker.png)
-### Identification ???
+Identification:
 Every tracker and monitor has their own unique private and public key, ranking is based on public keys rather than IP addresses. Any important control message should be encrypted. It is important to store messages for some time, because when problems arise they serves during investigation procedure.
 ![](http://s18.postimg.org/j0ks7teax/encryption_chain.png)
 ### Monitors
-Monitors are looking into trackers activity, ranking them according to some internal regulations( basically check how given tracker behaves ant rate them properly, idea is to outlaw some destructive trackers before  they will cause serious damage ), measuring  statistic and health of network, charging 3-rd parties like exchanges* or trackers* or nodes* for auditing services.
-*if those feel need to use given monitor service. ?????
+Monitors are looking into trackers activity, ranking them according to some internal regulations( basically check how given tracker behaves ant rate them properly, idea is to outlaw some destructive trackers before  they will cause serious damage ), measuring  statistic and health of network. They also are charging 3-rd parties like exchanges, trackers, or nodes for auditing services, if those need to use given monitor service.
 ![](http://s16.postimg.org/p3u4qxd51/reputation_Ranking.png)
 Typical reputation increase should follow below pattern:
 ![](http://s28.postimg.org/zab4ffq59/recomended_Reputation_Progres.png)
+
+Exchanges
+Since coins can't be converted back to bitcoins, there is need  to trade them on exchanges.
+I imagine that an exchanges have initiative to pay the most prominent monitors for proper audit. The reason of this is to create perception within traders that system is reliable and stable, although in fact it is as strong as its participants. So playing with better ones make whole business more robust.
+I estimate that market value of one rat coin should be around 75-80% of satoshi.
+
 ### Nodes
 Node perform wallet management, keep balance, send transfers. In order to perform its duties correctly node should establish  connections with most reliable  trackers. In case of  performing transfers it is also important to find the cheapest solution available.
 In order to achieve those goals, user may want to find trackers manually or use monitors. Node may ask any tracker about any balance in case of lack of cooperation. It may complain about tracker behaviour to monitor.
 In this network one never really knows if transaction  happens. Parties may agree that transaction is valid if, for example, top 10 reputable trackers accepted it, but those issues are pretty arbitrary in this environment and should be object of some kind of consensus.
 If, for example, transaction stalls and even most reputable tracker can't agree, after some time monitors will resolve issue and new  10  most reputable trackers emerge soon with the same version of truth. At that point others will have to comply to regain reputation.
 Theoretically may happened, that transaction is partially accepted by network, but network is not able to resolve who have made  mistake. This scenario  is possible  if a lot of trackers and monitors and nodes are malfunctioning and conduct fraudulent activities. In this case there is always chance that there will be a monitor which diagnoses issue properly and all honest  participants will unite around this truth in order to defend health of the network (and value they buried here).
-![](http://s29.postimg.org/wjwibfwo7/origin_Address.png) ???
+![](http://s29.postimg.org/wjwibfwo7/origin_Address.png)
 The roots of intrinsic value of ratcoin environment are inputs (from bitcoin blockchain) of 
 transactions to the ratcoin origin address, which are copied to ratcoin environment. In charge of this activity will be trackers which would scan the ratcoin origin bitcoin address for incoming transaction.
 Balance on ratcoin side will be equal to bitcoin which have been sent. It should be possible to reclaim them in ratcoin realm using the same private keys.
@@ -70,12 +74,6 @@ Sending Ack token condition:
 ![](http://s16.postimg.org/5lqsq2n1x/ack_token.png)
 Sending double spending token condition:
 ![](http://s27.postimg.org/5wv6wqgqb/double_Spending.png)
-
-### Exchanges
-
-Since coins can't be converted back to bitcoins, there is need  to trade them on exchanges.
-I imagine that an exchanges have initiative to pay the most prominent monitors for proper audit. The reason of this is to create perception within traders that system is reliable and stable, although in fact it is as strong as its participants. So playing with better ones make whole business more robust.
-I estimate that market value of one rat coin should be around 75-80% of satoshi.
 
 ### Problem handling
 Network contains certain amount of independently working trackers. In such environment it is very hard to spot and eliminate fraudulent behavior. Examples of fraudulent behaviour and ways to solve issue:
