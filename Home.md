@@ -1,5 +1,3 @@
-###My system called Ratcoin represents new approach to way how cryptocurrency may work. For now it is pure abstract consideration. I hope this new paradigm will find some traction within the community. Any constructive comment and critics are highly appreciated.
-
 [W pliku PDF](https://www.dropbox.com/s/usg57mtoscb47z3/post.pdf)
 
 [link q temat](https://github.com/salivan-ratcoin-dev-team/ratcoin/wiki#identification-)
