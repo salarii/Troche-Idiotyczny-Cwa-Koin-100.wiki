@@ -1,7 +1,5 @@
 [W pliku PDF](https://www.dropbox.com/s/usg57mtoscb47z3/post.pdf)
 
-[link q temat](https://github.com/salivan-ratcoin-dev-team/ratcoin/wiki#identification-)
-
 Drop creation of documentation for a while. I am preparing myself for actual development, do some planing and setup. I will start real work in May, since I will have much more time then.
 
 As of yet I don't have time to start any development (maybe  during summer)
