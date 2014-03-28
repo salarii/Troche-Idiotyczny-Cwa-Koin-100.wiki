@@ -82,8 +82,7 @@ Network contains certain amount of independently working trackers. In such envir
 * fail to cooperate with monitors
 * huge delays ( this is rather hardware or badly written software problem )
 
-??????????????
-Typowym narzedziem do usuwania tego typu problemow jest analiza wiadomosci wysyłanych pomiędzy trakerami przez monitor. poniewaz wiadomosci '(oznaczone/podpisane cyfrowo - signing messages - link)' sa takie dzieki temu monitor moze odtowrzyc warunki jakie zaistnialy podczas wystapienia problemu i znalezc jego zrodlo
+Typical method for solving such problems is to analyze messages sent between trackers by the monitor. Messages are signed, so monitor can recreate conditions that existed at the time of problem appearance and find source of the issue.
 ![](http://s30.postimg.org/ouvhhtiyp/problem_solving.png)
 In more complex situation there may arise need for monitor to step in and create so called fake tracker( or investigation tracker )
 The fake tracker try to  establish connections with trackers, which experienced communication problems and have been complaining about their counter party. The fake tracker triggers investigation procedure after connection is established.
