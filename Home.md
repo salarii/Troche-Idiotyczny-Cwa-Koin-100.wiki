@@ -26,7 +26,7 @@ Tracker  need   to  communicate  with  monitors  via diagnostic  protocol this i
 ![](http://s23.postimg.org/fcv20cb9n/tracker.png)
 Identification:
 Every tracker and monitor has their own unique private and public key, ranking is based on public keys rather than IP addresses. Any important control message should be encrypted. It is important to store messages for some time, because when problems arise they serves during investigation procedure.
-![](http://s18.postimg.org/j0ks7teax/encryption_chain.png)
+![](http://s24.postimg.org/azix4nynp/encryption_chain.png)
 ### Monitors
 Monitors are looking into trackers activity, ranking them according to some internal regulations( basically check how given tracker behaves ant rate them properly, idea is to outlaw some destructive trackers before  they will cause serious damage ), measuring  statistic and health of network. They also are charging 3-rd parties like exchanges, trackers, or nodes for auditing services, if those need to use given monitor service.
 ![](http://s16.postimg.org/p3u4qxd51/reputation_Ranking.png)
