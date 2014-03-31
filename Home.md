@@ -85,7 +85,7 @@ Typical method for solving such problems is to analyze messages sent between tra
 ![](http://s30.postimg.org/ouvhhtiyp/problem_solving.png)
 In more complex situation there may arise need for monitor to step in and create so called fake tracker( or investigation tracker )
 The fake tracker try to  establish connections with trackers, which experienced communication problems and have been complaining about their counter party. The fake tracker triggers investigation procedure after connection is established.
-![](http://s27.postimg.org/85ingmc5v/mute_problem.png)
+![](http://s18.postimg.org/b8qvm0gpl/mute_problem.png)
 Investigation procedure  fallows those rules:
 * Both  parties get virtual reputation penalty ( which  is proportional  to committed offense )
 * Fake tracker  performs  normal activities trying to reproduce condition under with previous problems arouse
