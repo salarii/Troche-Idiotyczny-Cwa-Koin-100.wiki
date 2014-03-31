@@ -55,6 +55,7 @@ Typical transaction flow ( simplified version, this is vital so I will elaborate
 * node try to find reputable and cheap tracker
 * generate three outputs transaction, one output will be destination address, second fee for tracker balance address, the rest send back to its own wallet.
 * tracker than  waits, bundle  all  recent  transactions and transmits them in one chunk to the network, other trackers are oblige to transmit it further( if monitors find out that some tracers failed to do so without the reason they are immediately outlawed ).
+
 ![](http://s3.postimg.org/s7159327n/transaction_Propagation.png)
 
 Every tracker after sending transactions waits to get back ok_token or fail_token( in case of double spending or fraudulent behavior of tracker ). Tracker  can  generate  ok_token when all his neighbor already know about given transaction and  consider them as valid. 
