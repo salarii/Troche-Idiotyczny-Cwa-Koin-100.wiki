@@ -43,7 +43,7 @@ In order to achieve those goals, user may want to find trackers manually or use 
 In this network one never really knows if transaction  happens. Parties may agree that transaction is valid if, for example, top 10 reputable trackers accepted it, but those issues are pretty arbitrary in this environment and should be object of some kind of consensus.
 If, for example, transaction stalls and even most reputable tracker can't agree, after some time monitors will resolve issue and new  10  most reputable trackers emerge soon with the same version of truth. At that point others will have to comply to regain reputation.
 Theoretically may happened, that transaction is partially accepted by network, but network is not able to resolve who have made  mistake. This scenario  is possible  if a lot of trackers and monitors and nodes are malfunctioning and conduct fraudulent activities. In this case there is always chance that there will be a monitor which diagnoses issue properly and all honest  participants will unite around this truth in order to defend health of the network (and value they buried here).
-![](http://s28.postimg.org/5361ryb99/origin_Address.png)
+![](http://s29.postimg.org/5j5o3z2on/origin_Address.png)
 The roots of intrinsic value of ratcoin environment are inputs (from bitcoin blockchain) of 
 transactions to the ratcoin origin address, which are copied to ratcoin environment. In charge of this activity will be trackers which would scan the ratcoin origin bitcoin address for incoming transaction.
 Balance on ratcoin side will be equal to bitcoin which have been sent. It should be possible to reclaim them in ratcoin realm using the same private keys.
