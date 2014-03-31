@@ -29,7 +29,7 @@ Every tracker and monitor has their own unique private and public key, ranking i
 ![](http://s24.postimg.org/azix4nynp/encryption_chain.png)
 ### Monitors
 Monitors are looking into trackers activity, ranking them according to some internal regulations( basically check how given tracker behaves ant rate them properly, idea is to outlaw some destructive trackers before  they will cause serious damage ), measuring  statistic and health of network. They also are charging 3-rd parties like exchanges, trackers, or nodes for auditing services, if those need to use given monitor service.
-![](http://s16.postimg.org/p3u4qxd51/reputation_Ranking.png)
+![](http://s18.postimg.org/cnvo2csd5/reputation_Ranking.png)
 Typical reputation increase should follow below pattern:
 ![](http://s28.postimg.org/zab4ffq59/recomended_Reputation_Progres.png)
 
