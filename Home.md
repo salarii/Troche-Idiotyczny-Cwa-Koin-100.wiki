@@ -64,10 +64,11 @@ If during above procedure participating tracker recognizes, that it receives imp
 ![](http://s30.postimg.org/pgfv06on5/typical_message_exchange.png)
 
 After some time node may ask the most reputable trackers if the transaction happened, the same procedure may be done by receiving node in order to prove transaction existence
-In case of problem with overflowing network, participants may try to stall each other or try negotiate some less rough timing. If any participant can't keep up with network for prolonged time its reputation will inevitably drop ( exception from  this are nodes which would be slow )
-Sending Ack token condition:
+In case of problem with overflowing network, participants may try to stall each other or try negotiate some less rough timing. If any participant can't keep up with network for prolonged time its reputation will inevitably drop ( exception from  this are nodes which would be slow ).
+Sending ack token and double spending token condition:
+
 ![](http://s16.postimg.org/5lqsq2n1x/ack_token.png)
-Sending double spending token condition:
+
 ![](http://s27.postimg.org/5wv6wqgqb/double_Spending.png)
 
 ### Problem handling
