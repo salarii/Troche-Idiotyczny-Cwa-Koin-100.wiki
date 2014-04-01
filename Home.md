@@ -1,4 +1,6 @@
-## **distrubuted micropayment system**
+## **Ratcoin - distrubuted micropayment system**
+
+Table of contents
 
 
 
