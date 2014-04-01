@@ -1,4 +1,5 @@
 [**Downloadable PDF version**](https://www.dropbox.com/s/8om8ml0wdh7gz24/Ratcoin_doc_1.01.pdf)
+
 The purpose of the system:
 * start with intrinsic value ( those are bitcoins locked forever in the ratcoin origin address which is effectively dead (with no known private key) )
 * no block chain
