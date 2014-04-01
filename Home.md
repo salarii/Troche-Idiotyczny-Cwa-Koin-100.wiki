@@ -1,3 +1,11 @@
+## **distrubuted micropayment system**
+
+
+
+
+
+
+
 [W pliku PDF](https://www.dropbox.com/s/usg57mtoscb47z3/post.pdf)
 [**auuu**](https://github.com/salivan-ratcoin-dev-team/ratcoin/wiki/Documentation)
 [**auuu2**](https://github.com/salivan-ratcoin-dev-team/ratcoin/wiki#trackers)
