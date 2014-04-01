@@ -1,4 +1,4 @@
-Planned purpose of the system:
+system features:
 * start with intrinsic value ( those are bitcoins locked forever in the ratcoin origin address which is effectively dead (with no known private key) )
 * no block chain
 * no miners 
