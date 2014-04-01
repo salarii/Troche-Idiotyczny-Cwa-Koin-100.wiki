@@ -1,11 +1,11 @@
 ## **Ratcoin - distrubuted micropayment system**
 
 ### Table of contents:
-[Key futures](as)
-[Documentation](aa)
-[How to compile](aa)
-[How to install] (aa)
-[Contributors & contact] (aa)
+* [Key futures](as)
+* [Documentation](aa)
+* [How to compile](aa)
+* [How to install] (aa)
+* [Contributors & contact] (aa)
 
 
 
