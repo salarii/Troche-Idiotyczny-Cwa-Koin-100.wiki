@@ -1,4 +1,4 @@
-[**Downloadable PDF version**](https://www.dropbox.com/s/u4f9uok909sxir2/Ratcoin_docu_1.01.pdf)
+[**Downloadable PDF version**](https://www.dropbox.com/s/8om8ml0wdh7gz24/Ratcoin_doc_1.01.pdf)
 
 Drop creation of documentation for a while. I am preparing myself for actual development, do some planing and setup. I will start real work in May, since I will have much more time then.
 
