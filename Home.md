@@ -115,6 +115,7 @@ In case of failure of the originating tracker in delivery of a transaction, it i
 A tracker is obliged to participate in synchronization with new network members. It creates copy of its balance attach  time stamp to it and send it to requesting tracker. It is up to new member to keep up with new transaction which take place  after given time stamp. Synchronization is heavy so it is low priority task for network it may be stalled for some time with low penalty.
 
 Since a tracker especially minor ones can be easily omitted  during a transactions bundle broadcasting, all tracker are obliged to  inform about processed tokens if asked. If given tracker notice lack of given token, in its record, it may request its content. This is higher priority task so potential penalty for stalling is more severe than in case of a synchronization request.
+![](http://s30.postimg.org/4gnb21sup/update_Transaction_Procedure.png)
 
 
 
