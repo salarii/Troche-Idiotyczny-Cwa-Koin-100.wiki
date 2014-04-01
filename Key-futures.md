@@ -6,5 +6,6 @@ Planned purpose of the system:
 * 1 satoshi equal 1 rat
 * general idea is to not put strict rules on monitors (rather to apply Darwin's law)
 * I hope that network  will regulate itself base on greed, trust and reputation of the system members.
-* just experiment, maybe one day became something meaningful
+* just experiment, maybe one day became something meaningful.
+
 [back to main](https://github.com/salivan-ratcoin-dev-team/ratcoin/wiki)
