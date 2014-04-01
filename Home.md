@@ -1,3 +1,5 @@
+
+***
 [W pliku PDF](https://www.dropbox.com/s/usg57mtoscb47z3/post.pdf)
 [**auuu**](https://github.com/salivan-ratcoin-dev-team/ratcoin/wiki/Documentation)
 [**auuu2**](https://github.com/salivan-ratcoin-dev-team/ratcoin/wiki#trackers)
@@ -118,9 +120,3 @@ Since a tracker especially minor ones can be easily omitted  during a transactio
 .
 .
 ![](http://s30.postimg.org/4gnb21sup/update_Transaction_Procedure.png)
-
-
-
-
-
-
