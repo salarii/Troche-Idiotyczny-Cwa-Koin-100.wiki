@@ -77,7 +77,7 @@ Network contains certain amount of independently working trackers. In such envir
 * rejection to connect or update for new network participants
 * staying  mute toward some trackers, isolating them  
 * creating fraudulent information in order to cause disruption of transaction processing
-* laying about cheating  behaviour of honest nodes in order to decrease their ranking
+* laying about cheating  behavior of honest nodes in order to decrease their ranking
 * fail to cooperate with monitors
 * huge delays ( this is rather hardware or badly written software problem )
 
