@@ -1,6 +1,4 @@
-[W pliku PDF](https://www.dropbox.com/s/usg57mtoscb47z3/post.pdf)
-[**auuu**](https://github.com/salivan-ratcoin-dev-team/ratcoin/wiki/Documentation)
-[**auuu2**](https://github.com/salivan-ratcoin-dev-team/ratcoin/wiki#trackers)
+[**Downloadable PDF version**](https://www.dropbox.com/s/usg57mtoscb47z3/post.pdf)
 
 Drop creation of documentation for a while. I am preparing myself for actual development, do some planing and setup. I will start real work in May, since I will have much more time then.
 
