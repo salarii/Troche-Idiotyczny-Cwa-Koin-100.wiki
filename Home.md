@@ -1,11 +1,11 @@
 ## **Ratcoin - distrubuted micropayment system**
 
 ### Table of contents:
-* [Key futures](as)
-* [Documentation](aa)
-* [How to compile](aa)
-* [How to install] (aa)
-* [Contributors & contact] (aa)
+* [**Key futures**](as)
+* [**Documentation**](https://github.com/salivan-ratcoin-dev-team/ratcoin/wiki/Documentation)
+* [**How to compile**](https://github.com/salivan-ratcoin-dev-team/ratcoin/wiki/How-to-compile)
+* [**How to install**] (https://github.com/salivan-ratcoin-dev-team/ratcoin/wiki/How-to-install)
+* [**Contributors & contact**] (https://github.com/salivan-ratcoin-dev-team/ratcoin/wiki/Contributors-&-Contact)
 
 
 
