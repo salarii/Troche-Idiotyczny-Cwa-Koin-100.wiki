@@ -1,6 +1,6 @@
 Salivan ( salivan.ratcoin.dev.team at gmail.com ) -  key concepts, project leader and main developer
 
-Czyrak - wiki, documentation editing
+Czyrak - wiki, documentation editing, infrastructure
 
 swider33 - gui testing and  development
 
