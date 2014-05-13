@@ -37,13 +37,5 @@ Optional:
 sudo apt-get install libminiupnpc-dev (must add --with-miniupnpc option with configure)
 sudo apt-get install libqrencode-dev
 
-sudo apt-get install libminiupnpc-dev (must add --with-miniupnpc option with configure)
-sudo apt-get install libqrencode-dev
-
-
-asdasdasd
-asdasdasdasdasdasdasdasd
-asdasdasdasdasdasdasdasdasdasd
-
 
 
