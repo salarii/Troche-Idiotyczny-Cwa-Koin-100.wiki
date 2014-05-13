@@ -34,6 +34,7 @@ Qt4 and protobuf
 apt-get install libqt4-dev libprotobuf-dev protobuf-compiler
 
 Optional:
+
 sudo apt-get install libminiupnpc-dev (must add --with-miniupnpc option with configure)
 sudo apt-get install libqrencode-dev
 
