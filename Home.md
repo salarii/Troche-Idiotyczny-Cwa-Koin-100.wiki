@@ -5,5 +5,5 @@
 * [**Documentation**](https://github.com/salivan-ratcoin-dev-team/ratcoin/wiki/Documentation)
 * [**Compile and install**](https://github.com/salivan-ratcoin-dev-team/ratcoin/wiki/Compile and install)
 * [**Contributors & Contact**] (https://github.com/salivan-ratcoin-dev-team/ratcoin/wiki/Contributors-&-Contact)
-* [**Status**]
+* [**Status**](https://github.com/salivan-ratcoin-dev-team/ratcoin/wiki/Status)
 
