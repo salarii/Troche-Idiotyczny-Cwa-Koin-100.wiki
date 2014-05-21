@@ -1,4 +1,6 @@
 someone sized name  ratcoin for  his coin, I need to change my name to something else
+*** new name will be  dims coin (the name  derive from distributed micropayment system ) 
+
 
 Working on transaction storage, those  are initial  steps  toward topic of  synchronization between trackers.
 After this, next task will be connection between trackers.
