@@ -39,4 +39,20 @@ sudo apt-get install libminiupnpc-dev (must add --with-miniupnpc option with con
 sudo apt-get install libqrencode-dev
 
 
+example for centos:
+yum install  autoconf
+yum install automake 
+./autogen.sh 
+
+and  than for example
+/configure  --enable-debug  --with-gui=qt4
+
+now I have to fill what is missing, this  machine was fresh so:
+
+yum install gcc-c++
+I knew  in advance 
+yum install PackageKit-qt-devel.i686
+
+
+
 
