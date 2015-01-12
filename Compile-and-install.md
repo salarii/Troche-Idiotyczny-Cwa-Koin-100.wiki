@@ -107,4 +107,7 @@ make
 
 make install
 
+protobuff  remains  missing  so : 
+
+./configure  --enable-debug  --with-gui=qt4  PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
 
