@@ -38,7 +38,7 @@ Optional:
 sudo apt-get install libminiupnpc-dev (must add --with-miniupnpc option with configure)    
 sudo apt-get install libqrencode-dev
 
-############################################
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 example for centos:
 
 yum install  autoconf
