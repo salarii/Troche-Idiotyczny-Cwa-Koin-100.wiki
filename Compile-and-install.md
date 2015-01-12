@@ -77,6 +77,14 @@ cd build_unix
 
 ../dist/configure --prefix=/usr    --enable-compat185  --enable-dbm --disable-static --enable-cxx
 
+make 
+
+make install
+
+yum install boost boost-devel boost-doc
+
+yum install openssl openssl-devel
+
 
 
 
