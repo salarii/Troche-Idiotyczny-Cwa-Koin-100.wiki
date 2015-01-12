@@ -38,7 +38,7 @@ Optional:
 sudo apt-get install libminiupnpc-dev (must add --with-miniupnpc option with configure)    
 sudo apt-get install libqrencode-dev
 
-
+############################################
 example for centos:
 
 yum install  autoconf
@@ -58,6 +58,14 @@ yum install gcc-c++
 I knew  in advance:
 
 yum install PackageKit-qt-devel.i686
+
+ok now I tried to be smart:
+
+yum -y groupinstall "Development Tools"
+
+yum -y install wget
+
+yum update -y && reboot
 
 
 
