@@ -47,7 +47,7 @@ yum install automake
 
 ./autogen.sh 
 
-and  than for example:
+and  than I tried such configuration:
 
 /configure  --enable-debug  --with-gui=qt4
 
