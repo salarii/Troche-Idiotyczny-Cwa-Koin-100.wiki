@@ -67,6 +67,17 @@ yum -y install wget
 
 yum update -y && reboot
 
+wget http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz
+
+tar -xzvf db-4.8.30.NC.tar.gz
+
+cd ./db-4.8.30.NC.tar.gz
+
+cd build_unix
+
+../dist/configure --prefix=/usr    --enable-compat185  --enable-dbm --disable-static --enable-cxx
+
+
 
 
 
