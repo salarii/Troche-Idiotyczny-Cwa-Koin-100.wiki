@@ -85,7 +85,26 @@ yum install boost boost-devel boost-doc
 
 yum install openssl openssl-devel
 
+download: http://pocoproject.org/releases/poco-1.4.6/poco-1.4.6p4.tar.gz
 
+tar xvfz poco-1.4.6p4.tar.gz
 
+cd poco-1.4.6p4
+
+./configure --no-tests --no-samples --omit=CppUnit,XML    
+make    
+make install
+
+wget http://protobuf.googlecode.com/files/protobuf-2.5.0.tar.bz2
+
+tar xfj protobuf-2.5.0.tar.bz2
+
+cd protobuf-2.5.0
+
+./configure
+
+make
+
+make install
 
 
