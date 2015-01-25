@@ -111,3 +111,72 @@ protobuff  remains  missing  so :
 
 ./configure  --enable-debug  --with-gui=qt4  PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
 
+make 
+############################
+Ubuntu  14.04  example
+
+apt-get install automake
+
+apt-get install autoconf
+
+apt-get install g++
+
+apt-get install build-essential 
+
+apt-get install pkg-config
+
+apt-get install qtbase5-dev
+
+apt-get install libssl-dev
+
+apt-get install libboost1.54-all-dev
+
+apt-get install wget
+
+wget http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz
+
+tar -xzvf db-4.8.30.NC.tar.gz
+
+cd ./db-4.8.30.NC
+
+cd build_unix
+
+../dist/configure --prefix=/usr    --enable-compat185  --enable-dbm --disable-static --enable-cxx
+
+make
+
+make install
+
+cd ../..
+
+apt-get install libpoco-dev
+
+wget http://protobuf.googlecode.com/files/protobuf-2.5.0.tar.bz2
+
+tar xfj protobuf-2.5.0.tar.bz2
+
+cd protobuf-2.5.0
+
+./configure
+
+make
+
+make install
+
+cd ..
+
+apt-get install  git 
+
+git clone https://github.com/salivan-ratcoin-dev-team/dims
+
+cd  dims
+
+./autogen.sh 
+
+./configure  --enable-debug  --with-gui=qt5 // no  problem  with protobuff  this  time 
+
+
+
+
+
+
