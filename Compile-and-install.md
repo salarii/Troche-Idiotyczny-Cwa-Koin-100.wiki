@@ -112,7 +112,7 @@ protobuff  remains  missing  so :
 ./configure  --enable-debug  --with-gui=qt4  PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
 
 make 
-############################
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 Ubuntu  14.04  example
 
 apt-get install automake
