@@ -129,6 +129,8 @@ apt-get install pkg-config
 
 apt-get install qtbase5-dev
 
+apt-get install qttools5-dev-tools
+
 apt-get install libssl-dev
 
 apt-get install libboost1.54-all-dev
