@@ -179,6 +179,8 @@ cd  dims
 
 ./configure  --enable-debug  --with-gui=qt5 // no  problem  with protobuff  this  time 
 
+make
+
 
 
 
