@@ -1,4 +1,4 @@
-## **Ratcoin - distrubuted micropayment system**
+## **DiMS - Distributed Micropayment System**
 
 ### Table of contents:
 * [**Key futures**](https://github.com/salivan-ratcoin-dev-team/ratcoin/wiki/Key-futures)
