@@ -86,6 +86,4 @@
 
 //**__******_`Logic Notes for Revisit:`_******__**//
 
-//**    __******_`The "Exit" Problem: You mentioned coins can't be converted back to BTC. This is why the 75-80% valuation is realistic—it's a "closed-loop" economy.`_******__**//
-
 //**    __******_`The Trust Bottleneck: The system relies heavily on Monitors. To keep it decentralized, you might want to ensure there are many competing Monitors, or the "Top 10" trackers could eventually vote on who gets to be a Monitor.`_******__**//
